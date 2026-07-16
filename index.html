@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title icon="">Matrix Table Generator
+        <link rel="icon" href="insights.png">
+    </title>
+    <!-- Attribution: Matrix icons created by HAJICON - Flaticon (https://www.flaticon.com/free-icons/matrix) -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="matrixRain"></canvas>
+    <div class="app-container">
+        <!-- Sidebar / Controls -->
+        <aside class="sidebar card-3d" id="sidebarCard">
+            <div class="brand-wrapper">
+                <div class="brand">
+                    <i class="fa-solid fa-table-list"></i>
+                    <h1>Matrix Generator</h1>
+                </div>
+                <br><br>
+
+
+            <div class="control-section">
+                <label for="numberInput">Enter Matrix Number</label>
+                <div class="input-group">
+                    <input type="number" id="numberInput" placeholder="e.g. 5" min="1" autocomplete="off">
+                    <button id="generateBtn" class="btn btn-primary">Generate</button>
+                    <br><br>
+
+                    <p class="brand-slogan">Empowering students to master mathematics and professionals to accelerate calculations.</p>
+            </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content / Invoice View -->
+        <main class="invoice-container">
+            <div class="invoice-paper card-3d" id="invoicePaper">
+                <div class="invoice-header">
+                    <div>
+                        <h2>INVOICE</h2>
+                        <p class="invoice-subtitle">Matrix Table Computation</p>
+                    </div>
+                    <div class="invoice-meta">
+                        <p><strong>Date:</strong> <span id="currentDate"></span></p>
+                    </div>
+                </div>
+                
+                <div class="invoice-body">
+                    <table id="matrixTable">
+                        <thead>
+                            <tr>
+                                <th>Multiplier</th>
+                                <th style="width: 50px; text-align: center;"></th>
+                                <th>Base Number</th>
+                                <th style="width: 50px; text-align: center;"></th>
+                                <th>Result</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <!-- Table rows will be generated here -->
+                            <tr class="empty-state">
+                                <td colspan="5">Enter a number and click Generate to see the table here.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="invoice-footer">
+                    <p>Thank you for your business.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
